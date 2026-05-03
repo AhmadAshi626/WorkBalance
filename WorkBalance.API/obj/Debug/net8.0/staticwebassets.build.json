@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "OO5SqQMyKFf/ckZcODhPH5m4OrT0EjFRcISkaQiLxcU=",
+  "Source": "WorkBalance.API",
+  "BasePath": "_content/WorkBalance.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

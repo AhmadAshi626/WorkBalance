@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\WorkBalance.API.props" />
+</Project>

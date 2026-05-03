@@ -1,0 +1,11 @@
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\bin\Debug\net8.0\WorkBalance.Domain.deps.json
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\bin\Debug\net8.0\WorkBalance.Domain.dll
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\bin\Debug\net8.0\WorkBalance.Domain.pdb
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\WorkBalance.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\WorkBalance.Domain.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\WorkBalance.Domain.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\WorkBalance.Domain.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\WorkBalance.Domain.dll
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\refint\WorkBalance.Domain.dll
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\WorkBalance.Domain.pdb
+C:\Users\USER\OneDrive\Desktop\WorkBalance\WorkBalance.Domain\obj\Debug\net8.0\ref\WorkBalance.Domain.dll
